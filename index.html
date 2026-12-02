@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dine Mate - Restaurant Recommendation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍽️ DINE MATE</h1>
+        <p>AI-Based Restaurant Recommendation System</p>
+    </header>
+
+
+    <!-- USER INPUT -->
+
+    <section class="input-section">
+
+        <h2>Find Your Best Restaurant</h2>
+
+        <label>📍 Location</label>
+
+        <input
+            type="text"
+            id="location"
+            placeholder="Enter your location"
+        >
+
+
+        <label>🍴 Food Preference</label>
+
+        <select id="foodPreference">
+
+            <option value="Biryani">
+                Biryani
+            </option>
+
+            <option value="Paneer">
+                Paneer
+            </option>
+
+            <option value="Dosa">
+                Dosa
+            </option>
+
+        </select>
+
+
+        <label>💰 Price Preference</label>
+
+        <select id="pricePreference">
+
+            <option value="Low">
+                Low - Under ₹150
+            </option>
+
+            <option value="Medium">
+                Medium - ₹150 to ₹250
+            </option>
+
+            <option value="High">
+                High - Above ₹250
+            </option>
+
+        </select>
+
+
+        <button onclick="recommendRestaurants()">
+            🔍 Recommend Restaurants
+        </button>
+
+    </section>
+
+
+    <!-- RECOMMENDATION RESULT -->
+
+    <section>
+
+        <h2>🏆 Recommended Restaurants</h2>
+
+        <div id="restaurantResults"></div>
+
+    </section>
+
+
+    <!-- FOOD ITEMS -->
+
+    <section>
+
+        <h2>🍽️ Popular Food Items</h2>
+
+        <div class="food-container">
+
+            <div class="food-card">
+
+                <h3>🍗 Chicken Biryani</h3>
+
+                <p>Price: ₹220</p>
+
+                <p>Quality: ⭐⭐⭐⭐⭐</p>
+
+                <p>Rating: ⭐⭐⭐⭐⭐</p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <h3>🧀 Paneer Butter Masala</h3>
+
+                <p>Price: ₹180</p>
+
+                <p>Quality: ⭐⭐⭐⭐</p>
+
+                <p>Rating: ⭐⭐⭐⭐</p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <h3>🥞 Masala Dosa</h3>
+
+                <p>Price: ₹100</p>
+
+                <p>Quality: ⭐⭐⭐⭐⭐</p>
+
+                <p>Rating: ⭐⭐⭐⭐</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEEDBACK -->
+
+    <section class="feedback">
+
+        <h2>📝 User Feedback</h2>
+
+        <label>Restaurant Name</label>
+
+        <input
+            type="text"
+            id="restaurantName"
+            placeholder="Enter restaurant name"
+        >
+
+
+        <label>Food Quality</label>
+
+        <select id="quality">
+
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Good</option>
+            <option value="3">⭐⭐⭐ Average</option>
+            <option value="2">⭐⭐ Poor</option>
+            <option value="1">⭐ Very Poor</option>
+
+        </select>
+
+
+        <label>Food Quantity</label>
+
+        <select id="quantity">
+
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Good</option>
+            <option value="3">⭐⭐⭐ Average</option>
+            <option value="2">⭐⭐ Poor</option>
+            <option value="1">⭐ Very Poor</option>
+
+        </select>
+
+
+        <label>Overall Rating</label>
+
+        <select id="rating">
+
+            <option value="5">⭐⭐⭐⭐⭐</option>
+            <option value="4">⭐⭐⭐⭐</option>
+            <option value="3">⭐⭐⭐</option>
+            <option value="2">⭐⭐</option>
+            <option value="1">⭐</option>
+
+        </select>
+
+
+        <label>💬 Your Comment</label>
+
+        <textarea
+            id="comment"
+            placeholder="Write your feedback..."
+        ></textarea>
+
+
+        <button onclick="submitFeedback()">
+            Submit Feedback
+        </button>
+
+
+        <div id="feedbackMessage"></div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
